@@ -1,1 +1,3 @@
-Welcome to the osdev wiki!
+## The とあるOS Wiki ##
+
+Welcome to the とあるOS Wiki!
