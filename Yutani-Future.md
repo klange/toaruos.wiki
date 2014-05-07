@@ -6,6 +6,7 @@ This is a quick list of future additions to Yutani:
 4. Keyboard layout management (currently hardcoded in keyboard library)
 
 
-Other stuff:
+# Other stuff:
+
 1. Need to port SDL to Yutani (from old compositor port)
 2. Probably want to package up all the Toaru-specific bits and finish the port *to* SDL...
