@@ -13,4 +13,4 @@ Like with the development of Yutani, the New World kernel will focus on learning
 ### Non-Goals
 
 1. Source compatibility with modules and existing kernel: There is no need to support the existing modules, they will be ported.
-2. Binary compatible with existing toaru binaries: We already broke this sufficiently with the move to Yutani. Source compatibility is preferred, though, and should only matter for a few things these days (particularly `shmem` and `pex`).
+2. Binary compatible with existing toaru binaries: We already broke this sufficiently with the move to Yutani. Source compatibility is preferred, though, and should only matter for a few things these days (particularly `shmem` and `pex`). Being compatible with the existing newlib glue is also not necessary - and in fact, would not work out well for some syscalls.
