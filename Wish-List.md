@@ -5,7 +5,7 @@ If you are looking for a project to work on for とあるOS, this is the place.
 ## Driver Projects
 
 ### Network Drivers
-Build a driver for a network card, finish the port of lwip, or build a new, in-house networking stack.
+Write a driver your favorite NIC, or contribute to the network stack.
 
 ### USB Stack
 Build a USB stack and generic drivers for keyboards / mice.
