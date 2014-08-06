@@ -35,23 +35,22 @@ A complete build of the toolchain with `make toolchain` takes about 30 minutes o
 
 If the build process fails, your best bet for support is to sit on my IRC channel (`#toaruos` on Freenode), post your question, and *wait* for me to eventually answer it (if I can). Leaving after five minutes will not get your question answered. If you are not around when I see your question, I won't even attempt to answer it. Do not attempt to report issues with build scripts as bugs - while some issues may actually be bugs in the scripts, they are usually not.
 
-After you have the toolchain build has completed, source the toolchain with `. toolchain/activate.sh` and then run `make` to build the kernel and userspace.
+After the toolchain build has completed, source the toolchain with `. toolchain/activate.sh` and then run `make` to build the kernel and userspace.
 
 The Makefile also includes some convenience targets for running とあるOS in QEMU. The most important of these is `make kvm`, which will attempt to run a fairly standard graphical environment, with KVM acceleration enabled. If you don't have KVM available, you may use `make run`, but expect the GUI to run poorly as it relies rather heavily on the CPU for compositing.
 
-The default image provides two user accounts, `root` with password `toor` and `local` with password `local`. The latter is the preferred account: as in any Unix-like system, you should not normally log in as `root`. Some system calls require root-level permissions, but as of writing this documentation filesystem permissions are not implemented.
+The default image provides two user accounts, `root` with password `toor` and `local` with password `local`. The latter is the preferred account: as in any Unix-like system, you should not normally log in as `root`. Some system calls require root-level permissions, but as of writing this documentation filesystem permissions are not implemented. A toy version of `sudo` will allow you to gain root priveleges from a terminal.
 
 ### Building an Image for VirtualBox, etc. ###
-An experimental, unsupported image building tool that will produce a "production-ready" image, including GRUB 2, is provided in the `util` directory. The script, `create-image.sh`, must be run as root and will produce a 1GB raw disk image which be converted to other formats as needed.
+An experimental, unsupported image building tool that will produce a "production-ready" image, including GRUB 2, is provided in the `util` directory. The script, `create-image.sh`, must be run as root and will produce a 1GB raw disk image which be converted to other formats as needed. Again, this tool is experimental and unsupported, and may only work under very similar setups to my own. You may wish to attempt the steps manually, but only if you understand what the tool is doing.
 
 ## Running
 
 The Makefile provides a few phony targets which will spin up qemu in various setups. Most of these targets have "regular" and "KVM-enabled" variants:
 
 - `run`/`kvm`: Start a typical desktop session. The system will boot to a graphical login screen.
-- `vga`/`vga-kvm`: Boot to a VGA text-mode interface.
-- `term`/`term-kvm`: Start the compositor with a single, full-screen terminal logged in as root.
-- `term-beta`: Starts a beta version of the new compositor (not useful for end-users).
+- `vga`/`vga-kvm`: Boot to a VGA text-mode interface with a login prompt.
+- `term`/`term-kvm`: Start the compositor with a single, full-screen terminal with a login prompt.
 - `headless`: Start qemu without a graphical interface, allowing for quick use of the serial console.
 
 All modes enable the serial console. This can be disabled by removing `debug_shell` from the default module list (`BOOT_MODULES`) in the Makefile. The serial console provides a kernel-space shell with some debugging commands and can be extended from other modules. A userspace shell can be started with the `shell` command, but will not have a full environment - run `login` to spawn a login prompt from the userspace shell. The serial console is able to determine its width and height with a `divine-size` command, which is useful if you plan on running userspace applications like Vim, otherwise applications will asume a default of 80x24.
