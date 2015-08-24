@@ -11,6 +11,8 @@ That said, there are a few things you will need before building とあるOS:
 
 On Ubuntu and Debian systems, the automated build scripts will attempt to install the prerequisite packages for building the toolchain. The toolchain is then used to build a number of libraries for userspace, the userspace itself, and then the kernel. The standard build tools do not create a bootable harddisk image, though an experimental tool is provided to do this if you want to test with an emulator other than qemu.
 
+If you are running Windows or OS X, you should try to use [Vagrant](http://docs.vagrantup.com/v2/getting-started/index.html) for your builds. We provide a `Vagrantfile` in `util/` which you'll want to copy into the root before using.
+
 ### Minimum Build Host Hardware Requirements ###
 
 It is recommended that you run your builds on real hardware.
@@ -43,6 +45,21 @@ The default image provides two user accounts, `root` with password `toor` and `l
 
 ### Building an Image for VirtualBox, etc. ###
 An experimental, unsupported image building tool that will produce a "production-ready" image, including GRUB 2, is provided in the `util` directory. The script, `create-image.sh`, must be run as root and will produce a 1GB raw disk image which be converted to other formats as needed. Again, this tool is experimental and unsupported, and may only work under very similar setups to my own. You may wish to attempt the steps manually, but only if you understand what the tool is doing.
+
+### Building a CD ISO ###
+Support for building live CDs is relatively new. The build process for CDs abuses the Makefile in very specific ways, and as such requires a fresh checkout.
+
+    # First, activate your working checkout
+    . toolchain/activate.sh
+    # Then clone the repository into a new directory.
+    git clone . cdrom
+    cd cdrom
+    # And build the CD
+    make cdrom
+
+You'll need a few things to make sure this process goes smoothly. Specifically, Grub with BIOS modules. If you're running on a UEFI system, you probably need to install a separate package (`grub-i386` or something similar) to ensure this is available. You'll also need `xorriso` in a configuration that supports grub's `grub-mkrescue` tool.
+
+The CD image will exclude a handful of native userspace bits as well as the development headers you have in your normal hard disk source tree from having built the toolchain the first time. Mostly, this is because we use a 64MB ramdisk in the live CD, and including these things would expand our ramdisk quite a bit.
 
 ## Running
 
