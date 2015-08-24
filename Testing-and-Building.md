@@ -7,7 +7,7 @@ Before trying とあるOS, keep in mind that it is a *hobby project*, not a prof
 That said, there are a few things you will need before building とあるOS:
 
 * **A capable build environment**: I develop under an Ubuntu derivative. I suggest the most recent *LTS* release of something like Xubuntu.
-* **An understanding of Unix build tools**: The build system for とあるOS is a disparate combination of shell scripts, Makefiles, and a bit of Python magic. If you are not already familiar with normal build tools on Unix-like systems, no amount of automation will help you resolve issues.
+* **An understanding of Unix build tools**: The build system for とあるOS is a disparate combination of shell scripts, Makefiles, and a bit of Python magic, all of which you may need to dig into to understand failures.
 
 On Ubuntu and Debian systems, the automated build scripts will attempt to install the prerequisite packages for building the toolchain. The toolchain is then used to build a number of libraries for userspace, the userspace itself, and then the kernel. The standard build tools do not create a bootable harddisk image, though an experimental tool is provided to do this if you want to test with an emulator other than qemu.
 
