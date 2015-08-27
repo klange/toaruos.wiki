@@ -1,3 +1,9 @@
+**Hold up!** This page is very outdated and is being considered for removal. A more up-to-date view of our "TODO" list is available through our issue tracking.
+
+
+***
+
+
 # Compositor functionality
 * Alt+Tab keyboard window switching (with previews)
 * Advertise window titles + icons
