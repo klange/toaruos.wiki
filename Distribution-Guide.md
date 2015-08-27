@@ -10,7 +10,7 @@ The easiest way to be in compliance with all of the licenses of a full ToaruOS d
 
 Note that misrepresentation of the source of licensed files may not be just a violation of copyright, but also [fraud](https://en.wikipedia.org/wiki/Fraud).
 
-We are not required to aggressively protect our copyrights, but will make our best efforts to correct noncompliance as we are made aware of it.
+We are not required to aggressively protect our copyrights, but will make our best efforts to correct noncompliance as we are made aware of it. If you need help, feel free to ask in our IRC channel - we're not lawyers, but we do know a thing or two about free software licenses.
 
 # Practical Considerations
 
