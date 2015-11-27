@@ -61,6 +61,12 @@ You'll need a few things to make sure this process goes smoothly. Specifically, 
 
 The CD image will exclude a handful of native userspace bits as well as the development headers you have in your normal hard disk source tree from having built the toolchain the first time. Mostly, this is because we use a 64MB ramdisk in the live CD, and including these things would expand our ramdisk quite a bit.
 
+#### Running CD ISOs
+
+You probably want to run CDs with QEMU. If your QEMU is older than 2.2.0, it will default to a graphics chipset that does not support the required video modes that the CD attempts to use - you'll need `-vga std` to fix this. It is also highly recommended that you increase the amount of RAM available to at least 512MB to ensure a stable experience, and enable KVM if you are on a Linux host. Don't forget to pass the CD ISO as a `-cdrom`, or QEMU will treat it as a hard disk instead.
+
+    qemu-system-i386 -vga std -m 512 -cdrom toaruos.iso -enable-kvm
+
 ## Running
 
 The Makefile provides a few phony targets which will spin up qemu in various setups. Most of these targets have "regular" and "KVM-enabled" variants:
