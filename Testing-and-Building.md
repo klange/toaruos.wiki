@@ -67,7 +67,7 @@ You probably want to run CDs with QEMU. If your QEMU is older than 2.2.0, it wil
 
     qemu-system-i386 -vga std -m 512 -cdrom toaruos.iso -enable-kvm
 
-## Running
+## Running development images (hard disks + separate kernels)
 
 The Makefile provides a few phony targets which will spin up qemu in various setups. Most of these targets have "regular" and "KVM-enabled" variants:
 
