@@ -14,7 +14,7 @@ The GUI uses a compositing window server that operates on shared memory regions.
 
 ## 4. Are you Japanese?
 
-I am a foreign resident of Japan, and an American citizen of European ancestry.
+I am a foreign resident of Japan, and an American citizen of European ancestry. I came to Japan while in university in 2010 for a "semester abroad" and returned later through my employer.
 
 ## 5. Why isn't ToaruOS 64-bit / SMP-capable / ported to my toaster?
 
