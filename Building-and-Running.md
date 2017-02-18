@@ -61,7 +61,7 @@ If you have built a CD, `make run` will run the CD instead of using a hard disk.
 
 ## Virtual Machine Configurations
 
-VirtualBox is the best-supported virtual machine for running ToaruOS (providing guest display and mouse integration, as well as full support for audio and networking), but QEMU provides better network performance in NAT modes (with mouse integration available through a new driver). VMWare is not officially supported, but much work is being done to ensure it works and improve functionality of the OS within both Player and Workstation.
+VirtualBox is the best-supported virtual machine for running ToaruOS (providing guest display and mouse integration, as well as full support for audio and networking), but QEMU provides better network performance in NAT modes (with mouse integration available through a new driver). VMWare is not officially supported, but progress is being made to ensure that it works and to improve functionality of the OS within both Player and Workstation.
 
 ### QEMU
 
