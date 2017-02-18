@@ -58,3 +58,27 @@ Once you have a functioning toolchain, you can also build CDs. You need to clone
 From the development environment, you can run `make run` to launch a QEMU virtual machine. You can also run `make virtualbox` which will build a bootstrap CD and launch VirtualBox.
 
 If you have built a CD, `make run` will run the CD instead of using a hard disk. For VirtualBox, use `make virtualbox-cdrom`.
+
+## Virtual Machine Configurations
+
+### QEMU
+
+Many different settings for QEMU are supported. KVM is recommended (`-M accel=kvm`), 1GB or more of RAM is preferred (`-m 1G`). You may choose between several network chipsets: `-net nic,model=rtl8139 -net user` or `model=pcnet` or `model=e1000` - by default, QEMU will use the `e1000` chipset unless you specify a network config option at which point QEMU will not provide a network card unless you specify one; note that the emulation for the `e1000` chipset makes it the slowest option under KVM. For graphics, `-vga std` is preferred as it supports arbitrary widths, but `-vga vmware` is also supported (it needs to round to even widths). For audio, `-soundhw pcspk,ac97` will provide full support. Consider passing `-rtc base=localtime` so that the RTC time is your local time (ToaruOS does not support timezones at the moment), and `-serial stdio` to make the serial logging functionality available.
+
+When booting a live CD with QEMU, you may enable the "VMWare absolute mouse" in the "Configure optional modules" menu. This module is disabled by default as its initialization/detection routines are untested on real hardware. When using the VMWare mouse module, you can toggle the functionality with `toggle_vmware_mouse.py relative` or `toggle_vmware_mouse.py absolute`, which is helpful if you want to play Quake.
+
+The recommended configuration for best results is:
+
+    qemu-system-i386 -m 1G -M accel=kvm -cdrom toaruos.iso -soundhw pcspk,ac97 -net nic,model=rtl8139 -net user -rtc base=localtime
+
+### VirtualBox
+
+VirtualBox should be configured with the default settings for the OS type "Unknown/Other" and a recommended 1GB or more of RAM. Both of the "AMD PCNet" and all three "Intel PRO/1000" series network cards should function - the AMD PCNet FAST III is selected by default in this configuration. VirtualBox's guest display and mouse integration support is enabled by default - you should disable mouse integration from the VM menu if you need a relative mouse pointer, eg. when playing games.
+
+### VMWare Player / Workstation
+
+Support for VMWare is limited and currently be worked on in 1.0.4. If you are using an earlier release (1.0.3 or older), disable the ATA/ATAPI DMA driver from the "Configure optional modules" menu in GRUB.
+
+The optimal configuration for VMWare can be obtained by selecting "Other (64-bit)" as the guest OS type. While ToaruOS is 32-bit only, this configuration selects particular network hardware which should function in the OS in 1.0.4 or newer. Audio support is not currently available in VMWare as it does not provide an ICH AC'97 audio chipset option (we are working on a driver for the Ensoniq ES1371 provided by VMWare). Please also ensure that you provide the VM with 1GB of RAM, as it will default to 256MB and this is insufficient for installing packages.
+
+As with QEMU, you may enable the "VMWare absolute mouse" in the "Configure optional modules" menu. This module is disabled by default as its initialization/detection routines are untested on real hardware. When using the VMWare mouse module, you can toggle the functionality with `toggle_vmware_mouse.py relative` or `toggle_vmware_mouse.py absolute`, which is helpful if you want to play Quake. Note that support for the VMWare absolute mouse is still experimental, and there are known issues in certain configurations when using it with VMWare, such as the mouse not being in the right place if the host window is moved.
