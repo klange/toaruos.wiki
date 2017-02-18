@@ -79,7 +79,7 @@ VirtualBox should be configured with the default settings for the OS type "Unkno
 
 ### VMWare Player / Workstation
 
-Support for VMWare is limited and currently be worked on in 1.0.4. If you are using an earlier release (1.0.3 or older), disable the ATA/ATAPI DMA driver from the "Configure optional modules" menu in GRUB.
+Support for VMWare is limited and currently being worked on in 1.0.4. If you are using an earlier release (1.0.3 or older), disable the ATA/ATAPI DMA driver from the "Configure optional modules" menu in GRUB.
 
 The optimal configuration for VMWare can be obtained by selecting "Other (64-bit)" as the guest OS type. While ToaruOS is 32-bit only, this configuration selects particular network hardware which should function in the OS in 1.0.4 or newer. Audio support is not currently available in VMWare as it does not provide an ICH AC'97 audio chipset option (we are working on a driver for the Ensoniq ES1371 provided by VMWare). Please also ensure that you provide the VM with 1GB of RAM, as it will default to 256MB and this is insufficient for installing packages.
 
