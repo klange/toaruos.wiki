@@ -61,6 +61,8 @@ If you have built a CD, `make run` will run the CD instead of using a hard disk.
 
 ## Virtual Machine Configurations
 
+VirtualBox is the best-supported virtual machine for running ToaruOS (providing guest display and mouse integration, as well as full support for audio and networking), but QEMU provides better network performance in NAT modes (with mouse integration available through a new driver). VMWare is not officially supported, but much work is being done to ensure it works and improve functionality of the OS within both Player and Workstation.
+
 ### QEMU
 
 Many different settings for QEMU are supported. KVM is recommended (`-M accel=kvm`), 1GB or more of RAM is preferred (`-m 1G`). You may choose between several network chipsets: `-net nic,model=rtl8139 -net user` or `model=pcnet` or `model=e1000` - by default, QEMU will use the `e1000` chipset unless you specify a network config option at which point QEMU will not provide a network card unless you specify one; note that the emulation for the `e1000` chipset makes it the slowest option under KVM. For graphics, `-vga std` is preferred as it supports arbitrary widths, but `-vga vmware` is also supported (it needs to round to even widths). For audio, `-soundhw pcspk,ac97` will provide full support. Consider passing `-rtc base=localtime` so that the RTC time is your local time (ToaruOS does not support timezones at the moment), and `-serial stdio` to make the serial logging functionality available.
