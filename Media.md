@@ -13,7 +13,7 @@
 - [Fossbytes - ToaruOS 1.0 Open Source OS Released After 6+ Years Of Development](https://fossbytes.com/toaruos-1-0-open-source/)
 
 # Print Publications
-- Linux Format, Issue 221, March 2017 - "ToaruOS 1.0" (snippet with screenshot)
+- Linux Format, Issue 222, April 2017 - "ToaruOS 1.0" (snippet with screenshot); [available in this sample from Issuu](https://issuu.com/futurepublishing/docs/lxf222.issuu)
 
 # Non-English/Japanese Media
 ## Spanish
