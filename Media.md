@@ -17,5 +17,8 @@
 
 # Non-English/Japanese Media
 ## Spanish
-- [MuyLinux - ToaruOS 1.0 es un sistema operativo Unix-like construido desde cero](http://www.muylinux.com/2017/02/14/toaruos-1-0)
-- [ComputerHoy - ToaruOS, un sistema operativo ideal para ordenadores lentos](http://computerhoy.com/noticias/software/toaruos-sistema-operativo-ideal-ordenadores-lentos-58296)
+- [MuyLinux - ToaruOS 1.0 es un sistema operativo Unix-like construido desde cero](http://www.muylinux.com/2017/02/14/toaruos-1-0) "ToaruOS 1.0 is a Unix-like operating system built from scratch"
+- [ComputerHoy - ToaruOS, un sistema operativo ideal para ordenadores lentos](http://computerhoy.com/noticias/software/toaruos-sistema-operativo-ideal-ordenadores-lentos-58296) "ToaruOS, an ideal operating system for slow computers" (quite the praise!)
+
+## Hungarian
+- [skamlinux.hu - ToaruOS 1.1.2](http://skamilinux.hu/toaruos-1-1-2/)
