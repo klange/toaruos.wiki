@@ -1,10 +1,10 @@
 ```c
 /* vim: tabstop=4 shiftwidth=4 noexpandtab
  *
- * This file is part of the ToAru Kernel and is released under
+ * This file is part of the Toaru Kernel and is released under
  * the terms of the NCSA License.
  *
- * This is an overview of the coding style for the ToAru Kernel.
+ * This is an overview of the coding style for the Toaru Kernel.
  * Source files should include a header describing the file, but
  * this is not the 70s, you do not need to list the file name.
  * Having a set of vim: command hints at the top will ensure that
@@ -29,7 +29,7 @@
  * @returns Stuff.
  */
 int function(int argument, void * pointer, char * string_array[]) {
-	/* Inline comments should use the classic C-style*/
+	/* Inline comments should use the classic C-style */
 	if (condition) {
 		/*
 		 * If a comment is sufficiently long, you should leave some
