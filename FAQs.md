@@ -6,7 +6,7 @@
 
 ## 2. Is ToaruOS a Linux distribution?
 
-No, not at all. ToaruOS's kernel is entirely in-house (though it was initially based on a few "getting started" guides for x86 kernels). The userspace is built against newlib, a C library typically used for embedded systems but also well known in the hobby OS community for being relatively easy to port (if lacking in some features for the sake of simplicity). The GUI and apps are mostly in-house, barring some ports.
+No, not at all. ToaruOS's kernel is entirely in-house (though it was initially based on a few "getting started" guides for x86 kernels). The userspace is also entirely in house, barring some third-party ports that are available in the "Extra" distribution.
 
 ## 3. How does ToaruOS's GUI work?
 
@@ -14,7 +14,7 @@ The GUI uses a compositing window server that operates on shared memory regions.
 
 ## 4. Are you Japanese?
 
-I am a foreign resident of Japan, and an American citizen of European ancestry. I came to Japan while in university in 2010 for a "semester abroad" and returned later through my employer.
+I am a foreign resident of Japan, and an American citizen of European ancestry. I came to Japan while in university in 2010 for a "semester abroad" and returned later through a former employer.
 
 ## 5. Why isn't ToaruOS 64-bit / SMP-capable / ported to my toaster?
 
@@ -22,4 +22,4 @@ ToaruOS was a project for me to learn x86, and I had a very specific goal in min
 
 ## 6. Does it run Webkit / Crysis / my tax software?
 
-ToaruOS is a new OS, with a new kernel, and as such ports take time. Webkit is particularly complicated and not something I've had the time to invest in. Thus far, Python has been the most involved port in terms of required OS support. Much like Linux, proprietary software for other OSes is never going to be supported directly, though the possibility of future port of Wine is definitely there - just don't expect the required graphics driver support to run any complex games.
+ToaruOS is a new OS, with a new kernel, and as such ports take time. Webkit is particularly complicated and not something I've had the time to invest in. Thus far, Python has been the most involved port in terms of required OS support. Much like Linux, proprietary software for other OSes is never going to be supported directly, though the possibility of a future port of Wine is definitely there - just don't expect the required graphics driver support to run any complex games.
