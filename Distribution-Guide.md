@@ -1,3 +1,5 @@
+*Note: This article somewhat outdated. The core of ToaruOS no longer includes any third-party components, so considerations for other licenses are only necessary if you pull in or produce your own packages.*
+
 While, in most cases, we would prefer that developers interested in modifying ToaruOS do so by contributing to the project directly, we have made our codebase available under a liberal BSD-style license which permits anyone to make modifications as they wish. That said, there are some legal requirements to modifications, as well as some practical advice we wish to dispense to prospective ToaruOS forks.
 
 # Legal Requirements
