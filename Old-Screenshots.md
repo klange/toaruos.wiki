@@ -1,8 +1,5 @@
-# とあるOS Throughout the Years
+This is a collection of very old screenshots of ToaruOS (well before the 1.0 release).
 
-Here's what とあるOS has looked like in the past:
-
-* [Old version of Draw!](http://i.imgur.com/uG1HFbg.png)
 * [Old, simple GUI decoration theme](http://i.imgur.com/kOpJ2.png)
 * [Running a Cairo demo](http://i.imgur.com/DQK7P.png)
 * [With multiple transparent terminals](http://i.imgur.com/K6nPC.png)
