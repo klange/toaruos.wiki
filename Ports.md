@@ -1,6 +1,6 @@
 This is a list of third-party software has been ported to ToaruOS, either before or after 1.6.x.
 
-# Currently Ported
+### Currently Ported
 
 - **GCC**
 - **Binutils**
@@ -12,7 +12,7 @@ This is a list of third-party software has been ported to ToaruOS, either before
 - **Quake (sdlquake)**
 - **Python 3.6**
 
-# Ported before 1.6.x and not yet updated or tested with 1.9.x
+### Ported before 1.6.x and not yet updated or tested with 1.9.x
 
 - **muPDF** - has a bunch of dependencies that also haven't been tested (libjpeg, et al.)
 - **libpng** - haven't bothered, probably builds fine
