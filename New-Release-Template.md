@@ -26,6 +26,5 @@ It is recommended that you run ToaruOS in a virtual machine / emulator, for maxi
 
 ## Known Issues
 
-- The File Browser's address bar is read-only.
 - Several utilities are missing functionality.
 - The libc's implementation of `scanf` is incredibly incomplete.
