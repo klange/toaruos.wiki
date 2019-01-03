@@ -2,7 +2,7 @@
 - [ToaruOS at 5 Years](https://www.youtube.com/watch?v=Wp5kl-NfpM8) - Talk given at Yelp circa 2015.
 - [ToaruOS at 5 Years (slidedeck)](http://toaruos.org/docs/talk.pdf)
 
-# Websites
+# Internet Publications
 - [DistroWatch.com - ToaruOS 1.0.4 review](https://distrowatch.com/weekly.php?issue=20170320#toaruos)
 - [Phoronix - ToAruOS: A Hobby Kernel & User-Space, Runs Mesa & GCC](https://www.phoronix.com/scan.php?page=news_item&px=MTgzMTk)
 - [Phoronix - ToaruOS With Kernel Written From Scratch Is Still In Development](https://www.phoronix.com/scan.php?page=news_item&px=ToaruOS-Development-2016)
