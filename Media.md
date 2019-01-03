@@ -14,6 +14,7 @@
 
 # Print Publications
 - Linux Format, Issue 222, April 2017 - "ToaruOS 1.0" (snippet with screenshot); [available in this sample from Issuu](https://issuu.com/futurepublishing/docs/lxf222.issuu)
+- Linux Journal, Issue 294, January 2019 - "Linux and the Multiverse - Way, Way Outside!" featured PonyOS, the downstream April Fools distribution of ToaruOS (PDF available to subscribers)
 
 # Non-English/Japanese Media
 ## Spanish
