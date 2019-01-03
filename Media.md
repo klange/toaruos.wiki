@@ -16,7 +16,7 @@
 - Linux Format, Issue 222, April 2017 - "ToaruOS 1.0" (snippet with screenshot); [available in this sample from Issuu](https://issuu.com/futurepublishing/docs/lxf222.issuu)
 - Linux Journal, Issue 294, January 2019 - "Linux and the Multiverse - Way, Way Outside!" featured PonyOS, the downstream April Fools distribution of ToaruOS (PDF available to subscribers)
 
-# Non-English/Japanese Media
+# Foreign-Language Media
 ## Spanish
 - [MuyLinux - ToaruOS 1.0 es un sistema operativo Unix-like construido desde cero](http://www.muylinux.com/2017/02/14/toaruos-1-0) "ToaruOS 1.0 is a Unix-like operating system built from scratch"
 - [ComputerHoy - ToaruOS, un sistema operativo ideal para ordenadores lentos](http://computerhoy.com/noticias/software/toaruos-sistema-operativo-ideal-ordenadores-lentos-58296) "ToaruOS, an ideal operating system for slow computers" (quite the praise!)
